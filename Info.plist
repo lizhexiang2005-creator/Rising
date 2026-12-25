@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh_CN</string>
+	<key>CFBundleDisplayName</key>
+	<string>Rising</string>
+	<key>CFBundleExecutable</key>
+	<string>CalendarLedger</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.local.calendarledger</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Rising</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>4.9</string>
+	<key>CFBundleVersion</key>
+	<string>37</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>点击语音录入时使用麦克风，在本机转写日程、收支或日记，不保存录音。</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>使用本机普通话识别将语音转成可修改的草稿，确认后才保存。</string>
+</dict>
+</plist>
